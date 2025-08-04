@@ -8,6 +8,7 @@ export default function Navbar(){
                     Beranda
                 </Link>
                 <Link href="/about" className="hover:text-yellow-300">Tentang</Link>
+                <Link href="/produk" className="hover:text-yellow-300">Produk</Link>
                 <Link href="/kontak" className="hover:text-yellow-300">Kontak</Link>
             </div>
         </nav>
